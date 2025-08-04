@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="gs_pos_bcv_rate.ControlButtonsExtension" t-inherit="point_of_sale.ControlButtons" t-inherit-mode="extension">
+    <xpath expr="//div[hasclass('control-buttons')]" position="inside"> 
+        <button class="btn btn-secondary btn-lg py-5" t-on-click="onClickCurrencyFilter">
+            <i class="fa fa-money" aria-hidden="true"></i>
+            <t>Moneda</t>
+        </button>
+    </xpath>
+</t>
+</templates>
